@@ -1,1 +1,1 @@
-{"name": "地理 単元別の流れ", "short_name": "地理 単元別", "start_url": "./", "display": "standalone", "background_color": "#fff0dd", "theme_color": "#8dcaa1", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "地理ストリーム", "short_name": "地理ストリーム", "start_url": "./", "display": "standalone", "background_color": "#fff0dd", "theme_color": "#8dcaa1", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
