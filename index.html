@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <title>地理ストリーム</title>
-<meta name="claude:search" content="中学地理を単元ごとに、上のあらすじ、左のストリーム、右の流れ図で理解する学習サイト。赤字の語句は空欄で、押すと答えが出る。緑の線のことばをタッチすると読みと意味が出る。クリーム地にパステルの枠。">
+<meta name="claude:search" content="中学地理を単元ごとに、上の大ストリーム図とストリームまとめボックス、左のストリーム、右の流れボックスで理解する学習サイト。赤字の語句は空欄で、押すと答えが出る。緑の線のことばをタッチすると読みと意味が出る。クリーム地にパステルの枠。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -462,14 +462,15 @@ button.w.k.qzok{outline:3px solid #2ec46b!important;outline-offset:2px;border-ra
  <div class="how" id="how" role="dialog" aria-label="サイトのつかいかた" hidden><button type="button" class="x" id="howX" aria-label="とじる">×</button>
   <p class="hh">サイトのつかいかた</p>
   <ul>
+   <li>上から、<b>大ストリーム</b>（単元の大事な一文）→<b>大ストリーム図（地図）</b>→<b>ストリームまとめボックス</b>（6つの箱）。その下の左が<b>ストリーム1～6</b>、右が<b>流れボックス</b>と<b>流れクイズ</b>です。<br>スマホでは、まとめボックスの下の船を左右に動かすと、6つの箱が見られます。</li>
    <li>「地理ストリームトップへ」でトップにもどり、ほかの単元や全体マップをえらべます。全体マップでは、地理ぜんぶのキーワードが1ページで見られます。押すと、そのストリームへ行きます。</li>
-   <li>上の地図は、押すと大きくなります。地図の点や、あらすじの箱を押すと、そのストリームへとびます。</li>
+   <li>上の地図は、押すと大きくなります。地図の点や、ストリームまとめボックスの箱を押すと、そのストリームへとびます。</li>
    <li><span class="u">緑の線</span>のことばをタッチすると、読みと意味が出ます。</li>
    <li><span class="k">水色の空欄</span>はマスプリの語句です。章ごとに番号が付いています。</li>
    <li>空欄を押すと、答え（ふりがな付き）が出ます。<br>もう一度押すと、意味が出ます。図があるときは、図のその場所が光り、図が大きく出ます。</li>
-   <li>流れの空欄の右の「?」を押すと、ヒントが出ます。</li>
+   <li>流れボックスの空欄の右の「?」を押すと、ヒントが出ます。</li>
    <li>「ストリーム」の札の右の緑のスピーカーを押すと、読み上げが始まります。<br>右上のボタンで、読む速さをかえられます。</li>
-   <li>流れの右下の「こたえ」で、その章の答えが全部出ます。<br>「消す」で空欄にもどります。</li>
+   <li>流れボックスの右下の「こたえ」で、その章の答えが全部出ます。<br>「消す」で空欄にもどります。</li>
    <li>「答えを全部見せる」で、全部の答えが出ます。</li>
   </ul>
  </div>
@@ -481,7 +482,7 @@ button.w.k.qzok{outline:3px solid #2ec46b!important;outline-offset:2px;border-ra
  </section>
  <section class="card big" id="big"><h2 id="big-h"></h2></section>
  <div class="card tlw"><div class="tl" id="tl"></div></div>
- <section class="card sum bm" aria-label="あらすじ 6コマ">
+ <section class="card sum bm" aria-label="ストリームまとめボックス">
   <h2 id="sum-h" hidden></h2>
   <p class="catch" id="catch" hidden></p>
   <ol class="beats" id="beats"></ol>
